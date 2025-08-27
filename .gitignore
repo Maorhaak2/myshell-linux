@@ -1,0 +1,25 @@
+# Object files
+*.o
+
+# Executables
+myshell
+looper
+*.out
+*.exe
+
+# Libraries
+*.a
+*.so
+
+# Logs / Debug
+*.log
+*.stackdump
+
+# Core dumps
+core
+core.*
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
